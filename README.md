@@ -107,7 +107,7 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@starrbeery](https://github.com/starrbeery) is sherif truman  (twin peaks)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Abaddon-Freeling](https://github.com/ Abaddon-Freeling) is  abaddon (haunted hotel)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤ
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Abaddon-Freeling](https://github.com/Abaddon-Freeling) is  abaddon (haunted hotel)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤ
  ㅤ⠀   ֺㅤ   
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@KayleighJudas](https://github.com/KayleighJudas) is viktor  (arcane league of legends)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 ⠀
@@ -137,7 +137,7 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
    ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@faded-radiance](https://github.com/faded-radiance) is eternal sugar cookie  (crk)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@princezammies](https://github.com/ princezammies) is red-haired shanks  (?)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@princezammies](https://github.com/princezammies) is red-haired shanks  (?)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
    ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@l0veis4ika](https://github.com/l0veis4ika) is eve/nadia  (no straight roads)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
