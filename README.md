@@ -157,14 +157,14 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
    ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kruItepes](https://github.com/kruItepes) is roadrunner  (looney tunes)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-       ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Heart0fGold](https://github.com/Heart0fGold) is karl  (guts & blackpowder)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Heart0fGold](https://github.com/Heart0fGold) is karl  (guts & blackpowder)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-         ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Ham-milton](https://github.com/Ham-milton) is scared french soldier  (guts & blackpowder‎ )‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+     ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Ham-milton](https://github.com/Ham-milton) is scared french soldier  (guts & blackpowder‎ )‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
                
 
-        ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@HerWordsKill](https://github.com/HerWordsKill) is prompto argentum ‎ ‎ㅤㅤand⠀[@CrisisShow](https://github.com/CrisisShow)⠀is⠀noctis lucis caelum⠀ㅤ(FFXIII versus) ⠀⠀⠀ꮽꮾㅤㅤ⠀ֺ  ֺㅤ   
+    ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@HerWordsKill](https://github.com/HerWordsKill) is prompto argentum ‎ ‎ㅤㅤand⠀[@CrisisShow](https://github.com/CrisisShow)⠀is⠀noctis lucis caelum⠀ㅤ(FFXIII versus) ⠀⠀⠀ꮽꮾㅤㅤ⠀ֺ  ֺㅤ   
 
-        ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Blsuf](https://github.com/Blsuf) is facty / blonde character  (fact attack adventures)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+    ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Blsuf](https://github.com/Blsuf) is facty / blonde character  (fact attack adventures)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
 
                
