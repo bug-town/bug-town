@@ -25,21 +25,21 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
  categories  (i accept suggestions) ⠀:
  
- 🐞⠀hilda's oomfs (´⌣`ʃƪ)⠀: 
+ 🐞⠀hilda's friends (´⌣`ʃƪ)⠀: 
  
  [@rickgriimes](https://github.com/rickgriimes)   [@kasane-nina](https://github.com/kasane-nina)  [@eddisode](https://github.com/eddisode)  [@luhkliet](https://github.com/luhkliet) [@denguemon](https://github.com/denguemon)  [@spam-tune](https://github.com/spam-tune) 
  
 ⭐⠀well-known / popular players (300+ to claim) (︶.̮︶✽) :
 
- [@denguemon](https://github.com/denguemon) (of course) [@01-800-papu](https://github.com/01-800-papu) [@OlgaSinxer](https://github.com/OlgaSinxer) [@burningsins](https://github.com/burningsins)  [@spam-tune](https://github.com/spam-tune) 
+ [@denguemon](https://github.com/denguemon) (of course) [@01-800-papu](https://github.com/01-800-papu) [@OlgaSinxer](https://github.com/OlgaSinxer) [@burningsins](https://github.com/burningsins)  [@spam-tune](https://github.com/spam-tune) [@needyourbIood](https://github.com/needyourbIood) [@l0veis4ika](https://github.com/l0veis4ika) [@kniferrific](https://github.com/kniferrific) [@poisonedritual](https://github.com/poisonedritual) [@Chemicalshot](https://github.com/Chemicalshot) [@kruItepes](kruItepes) 
  
  💤⠀always afk / offtab ⠀2( ᵘ ᵕ ᵘ ⁎) ⠀:
  
  [@Weepinglilies](https://github.com/Weepinglilies)
  
- 🌿⠀the prettiest skins ever⠀( ^_^)／⠀:
+ 🌿⠀the prettiest skin ever⠀( ^_^)／⠀:
  
- [@spam-tune](https://github.com/spam-tune) [@Weepinglilies](https://github.com/Weepinglilies)
+ [@spam-tune](https://github.com/spam-tune) [@Weepinglilies](https://github.com/Weepinglilies) [@Ham-milton](https://github.com/Ham-milton) 
  
  🐻⠀cute and kind people ⠀( •́ .̫ •̀ )⠀:
 
@@ -47,90 +47,125 @@ you will see me around with this dandy ! tell me if you need anything :o)
  
  🦄⠀whimsical people⠀(ٛɲ˃ ˑ̣̮ ˂ٛɳ) :
 
- [@dearvoidstar](https://github.com/dearvoidstar)⠀[meowpilled](https://github.com/meowpilled) [@DocHale](https://github.com/DocHale) 
+ [@dearvoidstar](https://github.com/dearvoidstar)⠀[meowpilled](https://github.com/meowpilled) [@DocHale](https://github.com/DocHale) [@Heart0fGold](https://github.com/Heart0fGold) 
  
  🌳⠀characters / medias ⠀(ﾉ･ｪ･)ﾉ⠀: 
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@rickgriimes](https://github.com/rickgriimes) is qcellbit  (QSMP)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ⠀𓈒⠀⠀[@rickgriimes](https://github.com/rickgriimes) is q!cellbit (QSMP) ꕀ 🦉 ⏜︵⠀
+  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kasane-nina](https://github.com/kasane-nina) is noelle holiday (deltarune)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ⠀𓈒⠀⠀[@kasane-nina](https://github.com/kasane-nina) is noelle (deltarune) ꕀ 🫎 ⏜︵⠀
-
- ⠀𓈒⠀⠀[@dandypilled](https://github.com/dandypilled) is dandy (dandys world) ꕀ 🌈 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dandypilled](https://github.com/dandypilled) is dandicus dancifer  (dw)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ
  
-   ⠀𓈒⠀⠀[@JEVERUS](https://github.com/JEVERUS) is  slasher  (forsaken) ꕀ 🍕 ⏜︵⠀
- 
-  ⠀𓈒⠀⠀[@denguemon](https://github.com/denguemon) is shin joong hyun (miin 1975) ꕀ 🎻 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@JEVERUS](https://github.com/JEVERUS) is slashee  (forsaken)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀ 
+ ֺㅤ   ㅤ   
+  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@denguemon](https://github.com/denguemon) is shin joong hyun  (miin 1975)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+  
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@01-800-papu](https://github.com/01-800-papu) is theobald the bird (mcyt)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@neverwanted2dance](https://github.com/neverwanted2dance) is vee (dw)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@01-800-papu](https://github.com/01-800-papu) is theobald the bird (mcyt) ꕀ 🐤 ⏜︵⠀
+  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@suntannedstepbrothr](https://github.com/suntannedstepbrothr) is BMO  (adventure time)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@neverwanted2dance](https://github.com/neverwanted2dance) is vee (dandy's world) ꕀ 🔋 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dearvoidstar](https://github.com/dearvoidstar) is  know lee / noli (forsaken)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@suntannedstepbrothr](https://github.com/suntannedstepbrothr) is BMO (adventure time) ꕀ ☘️ ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@eddisode](https://github.com/eddisode) is  jake sterling (tmf)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@dearvoidstar](https://github.com/dearvoidstar) is know lee / noli (forsaken) ꕀ 🦎 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@luhkliet](https://github.com/luhkliet) is chris redfield  (resident evil)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@futuristic-maniac](https://github.com/futuristic-maniac) is  nagito komaeda (danganronpa v2)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@mydigitalescape](https://github.com/mydigitalescape) is  robert chase (house md)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@eddisode](https://github.com/eddisode) is jake sterling (tmf) ꕀ 🎼 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@god-of-stories](https://github.com/god-of-stories) is loki laufeyson  (marvel)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   ⠀   ֺㅤ   
 
-   ⠀𓈒⠀⠀[@luhkliet](https://github.com/luhkliet) is chris redfield (resident evil) ꕀ 🦇 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@tellthatmick](https://github.com/tellthatmick) is  leon kennedy (resident evil)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   ⠀𓈒⠀⠀[@futuristic-maniac](https://github.com/futuristic-maniac) is nagito komaeda (danganronpa) ꕀ 🪶 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@vascoscoscos](https://github.com/vascoscoscos) is ji9star (gmnd)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@mydigitalescape](https://github.com/mydigitalescape) is robert chase (house md) ꕀ 🫀 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@andreslopper](https://github.com/andreslopper) is opera (mairimashita iruma kun)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@god-of-stories](https://github.com/god-of-stories) is loki laufeyson (marvel) ꕀ 🍪 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@starfollower](https://github.com/starfollower) is rocket  (phighting)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@tellthatmick](https://github.com/tellthatmick) is leon kennedy (resident evil) ꕀ 🐺 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@lonesomestreet](https://github.com/lonesomestreet) is graham coxon  (blur)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@vascoscoscos](https://github.com/vascoscoscos) is ji9star (gmnd) ꕀ 🐞 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@rydenyuri](https://github.com/rydenyuri) is ryan ross  (panic! at the disco)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@andreslopper](https://github.com/andreslopper) is opera (mairimashita iruma kun) ꕀ 🐭 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@planetlordd](https://github.com/planetlordd) is  planetlord (lifesteal smp)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@starfollower](https://github.com/starfollower) is rocket (phighting) ꕀ 🌠 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@angelicr0t](https://github.com/angelicr0t) is nurse harrow  (deadlock)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@needyourbIood](https://github.com/needyourbIood) is ryland grace  (project hail mary)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀
+ ֺㅤ   
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Worm-Farmer](https://github.com/Worm-Farmer) is pink in among us series  (rodamrix)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@lonesomestreet](https://github.com/lonesomestreet) is graham coxon (blur) ꕀ 🦆 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@wolfcutiee](https://github.com/wolfcutiee) is frankie  (knights of guinevere)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@rydenyuri](https://github.com/rydenyuri) is ryan ross
-(panic! at the disco) ꕀ 💽 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@D3V0TION](https://github.com/D3V0TION) is  ivan (bad things)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@planetlordd](https://github.com/planetlordd) is planetlord (lifesteal smp) ꕀ 🗡 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Weepinglilies](https://github.com/Weepinglilies) is  medkit (phighting)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@angelicr0t](https://github.com/angelicr0t) is nurse harrow (deadlock) ꕀ 🩺 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@starrbeery](https://github.com/starrbeery) is sherif truman  (twin peaks)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@needyourbIood](https://github.com/needyourbIood) is   is ryland grace (project hail mary) ꕀ 🕷 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Abaddon-Freeling](https://github.com/ Abaddon-Freeling) is  abaddon (haunted hotel)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤ
+ ㅤ⠀   ֺㅤ   
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@KayleighJudas](https://github.com/KayleighJudas) is viktor  (arcane league of legends)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@spam-tune](https://github.com/spam-tune) is  antenna (deltarune)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+  
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@duckseatbreads](https://github.com/duckseatbreads) is john jones  (DC)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@Worm-Farmer](https://github.com/Worm-Farmer) is pink in among us series (rodamrix) ꕀ 🛰 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@FORENSIC-AUTOPSY](https://github.com/FORENSIC-AUTOPSY) is boothill  (honkai star rail)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@sasukyo](https://github.com/sasukyo) is sasuke uchina  (naruto)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@wolfcutiee](https://github.com/wolfcutiee) is frankie (knights of guinevere) ꕀ 🐴 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@poisonedritual](https://github.com/poisonedritual) is twotime  (forsaken)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@D3V0TION](https://github.com/D3V0TION) is ivan (bad things) ꕀ 🐶 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@OlgaSinxer](https://github.com/OlgaSinxer) is katebakes430  (lost girl termina)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+  
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@V0RTlGERN](https://github.com/V0RTlGERN) is  vortigern (fate/grand order)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@Weepinglilies](https://github.com/Weepinglilies) is medkit (phighting) ꕀ 🩹 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Simonzky](https://github.com/Simonzky) is  sp7 (enneagram)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@starrbeery](https://github.com/starrbeery) is sherif truman (twin peaks) ꕀ ⛓️ ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@bigguykoi](https://github.com/bigguykoi) is tony stark  (marvel)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@Abaddon-Freeling](https://github.com/Abaddon-Freeling) is abaddon (haunted hotel) ꕀ 🪦 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@samuraswife](https://github.com/samuraswife) is yuji itadori  (jujutsu kaisen)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@KayleighJudas](https://github.com/KayleighJudas) is viktor (arcane league of legends) ꕀ 📜 ⏜︵⠀
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@qnakin](https://github.com/qnakin) is anakin skywalker  (star wars)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@spam-tune](https://github.com/spam-tune) is antenna (deltarune) ꕀ 📺 ⏜︵⠀
+  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@heavenslapdog](https://github.com/heavenslapdog) is monkey kid  (lego)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@duckseatbreads](https://github.com/duckseatbreads) is john jones (DC) ꕀ  🦅 ⏜︵⠀
+   ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@faded-radiance](https://github.com/faded-radiance) is eternal sugar cookie  (crk)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@FORENSIC-AUTOPSY](https://github.com/FORENSIC-AUTOPSY) is boothill (honkai star rail) ꕀ 🪵 ⏜︵⠀
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@princezammies](https://github.com/ princezammies) is red-haired shanks  (?)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  ⠀𓈒⠀⠀[@sasukyo](https://github.com/sasukyo) is sasuke (naruto) ꕀ 🐦‍⬛ ⏜︵⠀
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@l0veis4ika](https://github.com/l0veis4ika) is eve/nadia  (no straight roads)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   𓈒  [@poisonedritual](https://github.com/poisonedritual) is twotime (forsaken) ꕀ 🍁 ⏜︵
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@sharpfrostcherv](https://github.com/sharpfrostcherv) is travis rapid  (the moon i rot behind)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-  𓈒  [@OlgaSinxer](https://github.com/OlgaSinxer) is katebakes430 (garn47) ꕀ 🦊 ⏜︵
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dr-vanta](https://github.com/dr-vanta) is dr vanta  (loomian legacy)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   𓈒  [@V0RTlGERN](https://github.com/V0RTlGERN) is vortigern (fate/grand order) ꕀ ☁ ⏜︵
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kniferrific](https://github.com/kniferrific) is itzskeetxd662 (itzskeet_playz)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   𓈒  [@Simonzky](https://github.com/Simonzky) is sp7 (enneagram) ꕀ 🦝 ⏜︵
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@THE-SAINT-OF-DEATH](https://github.com/THE-SAINT-OF-DEATH) is  roronao zoro (one piece)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
-   𓈒  [@bigguykoi](https://github.com/bigguykoi) is tony stark (marvel) ꕀ 🌿 ⏜︵
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@skippadonn](https://github.com/skippadonn) is jackson storm  (pixar cars)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@disorderlyfashion](https://github.com/disorderlyfashion) is raphael  (tmnt 2012)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Chemicalshot](https://github.com/Chemicalshot) is Wemmbu  (MCYT)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kruItepes](https://github.com/kruItepes) is roadrunner  (looney tunes)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+       ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Heart0fGold](https://github.com/Heart0fGold) is karl  (guts & blackpowder)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+         ㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Ham-milton](https://github.com/Ham-milton) is scared french soldier  (guts & blackpowder‎ )‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+               
+
+        ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@HerWordsKill](https://github.com/HerWordsKill) is prompto argentum ‎ ‎ㅤㅤand⠀[@CrisisShow](https://github.com/CrisisShow)⠀is⠀noctis lucis caelum⠀ㅤ(FFXIII versus) ⠀⠀⠀ꮽꮾㅤㅤ⠀ֺ  ֺㅤ   
+
+        ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@Blsuf](https://github.com/Blsuf) is facty / blonde character  (fact attack adventures)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
 
+               
  <div align="center">
 
  ![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_341406418506531.gif) 
