@@ -51,12 +51,20 @@ you will see me around with this dandy ! tell me if you need anything :o)
  
  🥧⠀characters / medias ⠀(ﾉ･ｪ･)ﾉ⠀: 
 
+
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@livingforest](https://github.com/dandypilled) is hilda (hilda)  ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ
+ 
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dandypilled](https://github.com/dandypilled) is dandicus dancifer  (dw)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ
  
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@rickgriimes](https://github.com/rickgriimes) is qcellbit  (QSMP)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
+  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@eddisode](https://github.com/eddisode) is  jake sterling (tmf)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+
+ ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@luhkliet](https://github.com/luhkliet) is chris redfield  (resident evil)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
+⠀
+
   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kasane-nina](https://github.com/kasane-nina) is noelle holiday (deltarune)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dandypilled](https://github.com/dandypilled) is dandicus dancifer  (dw)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ
  
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@JEVERUS](https://github.com/JEVERUS) is slashee  (forsaken)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀ 
  ֺㅤ   ㅤ   
@@ -69,10 +77,7 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@dearvoidstar](https://github.com/dearvoidstar) is  know lee / noli (forsaken)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@eddisode](https://github.com/eddisode) is  jake sterling (tmf)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
- ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@luhkliet](https://github.com/luhkliet) is chris redfield  (resident evil)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
-⠀
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@futuristic-maniac](https://github.com/futuristic-maniac) is  nagito komaeda (danganronpa v2)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 ⠀
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@mydigitalescape](https://github.com/mydigitalescape) is  robert chase (house md)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
