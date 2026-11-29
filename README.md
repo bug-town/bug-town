@@ -8,9 +8,9 @@
 
 <div align="center">
  
-![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39462270950882.gif) welcome to bug-town, friend! nominate yourself and your friends as any media you like! :o) created by [@livingforest](https://github.com/livingforest) (bmf!) 
+![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39462270950882.gif) ⠀welcome to bug-town, friend! nominate yourself and your friends as any media you like! :o) created by [@livingforest](https://github.com/livingforest) (bmf!) 
 
- i do not accept loli/shotacons, tcc or anything related. please tell me if someone added on this list is problematic. (whisper me)　ֻ𑙕〣◞ᱹ ̫ ᱹ◟᠔⠀![](https://files.catbox.moe/11wlae.gif) 
+ i do not accept loli/shotacons, tcc or anything related. please tell me if someone added on this list is problematic. (whisper me)　ֻ^_^⠀![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39442270681775.gif) 
 
  i will be closing the requests when i get a significant amount of people signing the atabook, and opening again when i finish it. ![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39439422274172.gif) you have the right to send the message twice if i didn't see it before, but please dont spam! 
  
