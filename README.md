@@ -14,7 +14,7 @@
 
  i will be closing the requests when i get a significant amount of people signing the atabook, and opening again when i finish it. ![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39439422274172.gif) you have the right to send the message twice if i didn't see it before, but please dont spam! 
  
- ![](https://file.garden/audlqd-vsy--Bkws/ezgif-893cb67606c98dc6.gif) 
+ ![](https://file.garden/audlqd-vsy--Bkws/ezgif-7f286ce5e7971df2.gif) 
 
  
 you will see me around with this dandy ! tell me if you need anything :o) 
