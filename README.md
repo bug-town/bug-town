@@ -25,31 +25,31 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
  categories  (i accept suggestions) ⠀:
  
- 🐞⠀hilda's friends (´⌣`ʃƪ)⠀: 
+ 🎁⠀hilda's friends (´⌣`ʃƪ)⠀: 
  
  [@rickgriimes](https://github.com/rickgriimes)   [@kasane-nina](https://github.com/kasane-nina)  [@eddisode](https://github.com/eddisode)  [@luhkliet](https://github.com/luhkliet) [@denguemon](https://github.com/denguemon)  [@spam-tune](https://github.com/spam-tune) 
  
-⭐⠀well-known / popular players (300+ to claim) (︶.̮︶✽) :
+🎄⠀well-known / popular players (300+ to claim) (︶.̮︶✽) :
 
  [@denguemon](https://github.com/denguemon) (of course) [@01-800-papu](https://github.com/01-800-papu) [@OlgaSinxer](https://github.com/OlgaSinxer) [@burningsins](https://github.com/burningsins)  [@spam-tune](https://github.com/spam-tune) [@needyourbIood](https://github.com/needyourbIood) [@l0veis4ika](https://github.com/l0veis4ika) [@kniferrific](https://github.com/kniferrific) [@poisonedritual](https://github.com/poisonedritual) [@Chemicalshot](https://github.com/Chemicalshot) [@kruItepes](kruItepes) 
  
- 💤⠀always afk / offtab ⠀2( ᵘ ᵕ ᵘ ⁎) ⠀:
+ 🥮⠀always afk / offtab ⠀2( ᵘ ᵕ ᵘ ⁎) ⠀:
  
  [@Weepinglilies](https://github.com/Weepinglilies)
  
- 🌿⠀the prettiest skin ever⠀( ^_^)／⠀:
+ 🎅⠀the prettiest skin ever⠀( ^_^)／⠀:
  
  [@spam-tune](https://github.com/spam-tune) [@Weepinglilies](https://github.com/Weepinglilies) [@Ham-milton](https://github.com/Ham-milton) 
  
- 🐻⠀cute and kind people ⠀( •́ .̫ •̀ )⠀:
+ 🦌⠀cute and kind people ⠀( •́ .̫ •̀ )⠀:
 
  [@luhkliet](https://github.com/luhkliet) [@JEVERUS](https://github.com/JEVERUS)  [@meowpilled](https://github.com/meowpilled) [@NikaMokochi](https://github.com/NikaMokochi) [@HerWordsKill](https://github.com/HerWordsKill) [@OlgaSinxer](https://github.com/OlgaSinxer) [@skippadonn](https://github.com/skippadonn) 
  
- 🦄⠀whimsical people⠀(ٛɲ˃ ˑ̣̮ ˂ٛɳ) :
+ ⭐⠀whimsical people⠀(ٛɲ˃ ˑ̣̮ ˂ٛɳ) :
 
  [@dearvoidstar](https://github.com/dearvoidstar)⠀[meowpilled](https://github.com/meowpilled) [@DocHale](https://github.com/DocHale) [@Heart0fGold](https://github.com/Heart0fGold) 
  
- 🌳⠀characters / medias ⠀(ﾉ･ｪ･)ﾉ⠀: 
+ 🥧⠀characters / medias ⠀(ﾉ･ｪ･)ﾉ⠀: 
 
  
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@rickgriimes](https://github.com/rickgriimes) is qcellbit  (QSMP)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
