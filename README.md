@@ -8,7 +8,7 @@
 
 <div align="center">
  
-![](https://files.catbox.moe/yjnd3a.jpg) welcome to bug-town, friend! nominate yourself and your friends as any media you like! :o) created by [@livingforest](https://github.com/livingforest) (bmf!) 
+![](https://file.garden/audlqd-vsy--Bkws/Tumblr_l_39462270950882.gif) welcome to bug-town, friend! nominate yourself and your friends as any media you like! :o) created by [@livingforest](https://github.com/livingforest) (bmf!) 
 
  i do not accept loli/shotacons, tcc or anything related. please tell me if someone added on this list is problematic. (whisper me)　ֻ𑙕〣◞ᱹ ̫ ᱹ◟᠔⠀![](https://files.catbox.moe/11wlae.gif) 
 
