@@ -50,6 +50,8 @@ you will see me around with this dandy ! tell me if you need anything :o)
  [@dearvoidstar](https://github.com/dearvoidstar)⠀[meowpilled](https://github.com/meowpilled) [@DocHale](https://github.com/DocHale) [@Heart0fGold](https://github.com/Heart0fGold) 
  
  🌳⠀characters / medias ⠀(ﾉ･ｪ･)ﾉ⠀: 
+
+ 
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@rickgriimes](https://github.com/rickgriimes) is qcellbit  (QSMP)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kasane-nina](https://github.com/kasane-nina) is noelle holiday (deltarune)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
