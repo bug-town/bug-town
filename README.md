@@ -62,7 +62,6 @@ you will see me around with this dandy ! tell me if you need anything :o)
 
  ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@luhkliet](https://github.com/luhkliet) is chris redfield  (resident evil)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 ⠀
-
   ㅤㅤ◠ㅤㅤㅤㅤ 𖹭ㅤㅤㅤ[@kasane-nina](https://github.com/kasane-nina) is noelle holiday (deltarune)‎ ‎ㅤㅤㅤㅤㅤꮽꮾㅤㅤ⠀   ֺㅤ   
 
  
