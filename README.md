@@ -27,7 +27,7 @@ you will see me around with this dandy ! tell me if you need anything :o)
  
  🎁⠀hilda's friends (´⌣`ʃƪ)⠀: 
  
- [@rickgriimes](https://github.com/rickgriimes)   [@kasane-nina](https://github.com/kasane-nina)  [@eddisode](https://github.com/eddisode)  [@luhkliet](https://github.com/luhkliet) [@denguemon](https://github.com/denguemon)  [@spam-tune](https://github.com/spam-tune) 
+[@dandypilled](https://github.com/dandypilled) ₍ᐢ•ﻌ•ᐢ₎ [@rickgriimes](https://github.com/rickgriimes)   [@kasane-nina](https://github.com/kasane-nina)  [@eddisode](https://github.com/eddisode) [@flowerboy](https://github.com/fIowerboy) [@boyskissing](https://github.com/boyskissing) [@arrowhazard](https://github.com/arrowhazard) [@vysters](https://github.com/vysters) [@luhkliet](https://github.com/luhkliet) [@blackbirds](https://github.com/bIackbirds) [@denguemon](https://github.com/denguemon)  [@spam-tune](https://github.com/spam-tune) 
  
 🎄⠀well-known / popular players (300+ to claim) (︶.̮︶✽) :
 
